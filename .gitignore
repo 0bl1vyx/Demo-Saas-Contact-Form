@@ -1,0 +1,11 @@
+# Dependencies
+node_modules/
+
+# Environment variables (never commit secrets or live webhook URLs)
+.env
+.env.local
+
+# Logs & OS artifacts
+*.log
+.DS_Store
+Thumbs.db

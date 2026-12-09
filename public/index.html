@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book a Demo — SignalPulse AI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="ambient-glow" aria-hidden="true"></div>
+
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="/" class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 12h4l3-7 4 14 3-7h4" />
+          </svg>
+        </span>
+        <span class="brand-name">SignalPulse <span class="brand-accent">AI</span></span>
+      </a>
+
+      <a href="mailto:hello@signalpulse.ai" class="nav-link">hello@signalpulse.ai</a>
+    </div>
+  </header>
+
+  <main class="container main-layout">
+    <!-- Left Column: Authentic SaaS Sales Copy & Social Proof -->
+    <section class="sales-column">
+      <h1 class="headline">See SignalPulse in action.</h1>
+
+      <p class="subheadline">
+        Book a tailored walkthrough with our product team and see how modern revenue teams turn buyer signals into pipeline.
+      </p>
+
+      <ul class="checklist" aria-label="What the demo covers">
+        <li>
+          <span class="check-icon" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="20 6 9 17 4 12" />
+            </svg>
+          </span>
+          <span>Live walkthrough tailored to your current GTM stack</span>
+        </li>
+        <li>
+          <span class="check-icon" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="20 6 9 17 4 12" />
+            </svg>
+          </span>
+          <span>Custom data enrichment &amp; routing architecture review</span>
+        </li>
+        <li>
+          <span class="check-icon" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="20 6 9 17 4 12" />
+            </svg>
+          </span>
+          <span>Transparent pricing and rollout timeline</span>
+        </li>
+      </ul>
+
+      <figure class="quote-card">
+        <blockquote>
+          “SignalPulse cut our inbound response time from four hours to under two minutes and doubled qualified pipeline for our AE team.”
+        </blockquote>
+        <figcaption class="quote-author">
+          <div class="author-avatar" aria-hidden="true">ML</div>
+          <div>
+            <div class="author-name">Maya Lin</div>
+            <div class="author-role">Head of RevOps, Northstar Cloud</div>
+          </div>
+        </figcaption>
+      </figure>
+
+      <p class="response-sla">We respond to all demo requests within 2 business hours.</p>
+    </section>
+
+    <!-- Right Column: Clean Single-Column Form Card -->
+    <section class="form-column">
+      <div class="saas-card">
+        <div id="formView">
+          <div class="card-header">
+            <h2 class="card-title">Request a personalized demo</h2>
+            <p class="card-subtitle">Tell us a bit about your team and we’ll set up a tailored session.</p>
+          </div>
+
+          <form id="demoForm" novalidate>
+            <div class="form-stack">
+              <div class="field">
+                <label for="fullName">Full Name</label>
+                <input
+                  id="fullName"
+                  name="fullName"
+                  type="text"
+                  autocomplete="name"
+                  placeholder="Alex Rivera"
+                  required
+                />
+              </div>
+
+              <div class="field">
+                <label for="workEmail">Work Email</label>
+                <input
+                  id="workEmail"
+                  name="workEmail"
+                  type="email"
+                  autocomplete="email"
+                  placeholder="alex@company.com"
+                  required
+                />
+              </div>
+
+              <div class="field">
+                <label for="companyName">Company Name</label>
+                <input
+                  id="companyName"
+                  name="companyName"
+                  type="text"
+                  autocomplete="organization"
+                  placeholder="Acme Corp"
+                  required
+                />
+              </div>
+
+              <div class="field">
+                <label for="companyDomain">Company Website</label>
+                <input
+                  id="companyDomain"
+                  name="companyDomain"
+                  type="text"
+                  autocomplete="url"
+                  placeholder="acme.com"
+                  required
+                />
+              </div>
+
+              <div class="field">
+                <label for="teamSize">Team Size</label>
+                <select id="teamSize" name="teamSize" required>
+                  <option value="1-10">1–10 employees</option>
+                  <option value="11-50">11–50 employees</option>
+                  <option value="51-200" selected>51–200 employees</option>
+                  <option value="200+">200+ employees</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="useCase">How can we help?</label>
+                <textarea
+                  id="useCase"
+                  name="useCase"
+                  rows="3"
+                  placeholder="Share your goals, target CRM, or workflows you’d like to streamline..."
+                  required
+                ></textarea>
+              </div>
+            </div>
+
+            <button type="submit" class="submit-btn" id="submitBtn">
+              <span class="btn-spinner" aria-hidden="true"></span>
+              <span class="btn-label">Book a Demo</span>
+            </button>
+
+            <div id="formError" class="form-error hidden" role="alert" aria-live="polite"></div>
+          </form>
+        </div>
+
+        <!-- Genuine SaaS Confirmation View -->
+        <div id="successView" class="success-view hidden" aria-live="polite">
+          <div class="success-icon" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="20 6 9 17 4 12" />
+            </svg>
+          </div>
+          <h2 class="success-heading" id="successHeading"></h2>
+          <p class="success-message" id="successMessage"></p>
+          <button type="button" class="reset-btn" id="resetBtn">Submit another request</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>
